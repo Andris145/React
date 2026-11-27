@@ -10,7 +10,7 @@ export default function Nevjegy({nev,osztaly,kor,email,bemutatkozas}) {
         <p>{osztaly}</p>
         <p>{kor}</p>
         <p>{bemutatkozas}</p>
-        <p><a href="mintamate@gmail.com">{email}</a></p>
+        <p><a href="mailto: mintaadam@gmail.com">{email}</a></p>
       </div>
     </>
   )

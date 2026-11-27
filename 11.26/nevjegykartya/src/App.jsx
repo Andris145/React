@@ -10,8 +10,8 @@ function App() {
       "nev":"Minta Máté",
       "osztaly":"13.C",
       "kor":`${new Date().getFullYear()-2008} éves`,
-      "email":"",
-      "bemutatkozas":""
+      "email":"mintaadam@gmail.com",
+      "bemutatkozas":"valami"
     }
     const kezseg = {
           "kez": ["Kezseg1", "Kezseg2", "Kezseg3", "Kezseg4", "Kezseg5"]

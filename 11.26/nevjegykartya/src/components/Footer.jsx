@@ -1,4 +1,4 @@
-export default function Footer(nev) {
+export default function Footer({nev}) {
 
     return (
         <footer>

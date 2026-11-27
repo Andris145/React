@@ -1,0 +1,10 @@
+body{
+    background-color: lightgray;
+    font-size: 1.1rem;
+}
+
+section{
+    border: 1px solid darkgray;
+    border-radius: 7px;
+    margin: 10px;
+}
