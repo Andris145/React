@@ -52,10 +52,10 @@ export default function Program() {
             <fieldset>
                 <legend>Programming Skill</legend>
                 <div className="inline-group">
-                    <label><input type="checkbox" name="skill" value="java"onChange={handleChange}/> Java</label>
+                    <label><input type="checkbox" name="java" value="java"onChange={handleChange}/> Java</label>
                    
-                    <label><input type="checkbox" name="skill" value="cpp" onChange={handleChange}/> C++</label>
-                    <label><input type="checkbox" name="skill" value="csharp" onChange={handleChange}/> C#</label>
+                    <label><input type="checkbox" name="cpp" value="cpp" onChange={handleChange}/> C++</label>
+                    <label><input type="checkbox" name="csharp" value="csharp" onChange={handleChange}/> C#</label>
                 </div>
             </fieldset>
 
