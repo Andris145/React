@@ -85,7 +85,7 @@ export default function Novell() {
 
             <div className="button-row">
                 <input type="submit" value="Login" onClick={handleSubmit}/>
-                <input type="reset" value="Reset" onClick={handleSubmit} />
+                <input type="reset" value="Reset"/>
             </div>
 
         </form>

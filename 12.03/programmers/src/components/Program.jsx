@@ -17,7 +17,7 @@ export default function Program() {
         const {name, value, type, checked} = e.target
         setFormData(prevState=>({
             ...prevState,
-            [name]:type ==='checkbox'? checked:value
+            [name || value]:type ==='checkbox'? checked:value
         }))
     }
 
@@ -53,7 +53,6 @@ export default function Program() {
                 <legend>Programming Skill</legend>
                 <div className="inline-group">
                     <label><input type="checkbox" name="java" value="java"onChange={handleChange}/> Java</label>
-                   
                     <label><input type="checkbox" name="cpp" value="cpp" onChange={handleChange}/> C++</label>
                     <label><input type="checkbox" name="csharp" value="csharp" onChange={handleChange}/> C#</label>
                 </div>
