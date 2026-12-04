@@ -8,3 +8,19 @@ section{
     border-radius: 7px;
     margin: 10px;
 }
+
+main{
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+
+main > div{
+    background-color: white;
+    border-radius: 7px;
+    padding: 4px 12px;
+    margin: 10px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
